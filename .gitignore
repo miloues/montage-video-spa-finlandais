@@ -1,0 +1,11 @@
+build/
+rushes/
+*.mp4
+*.mov
+*.wav
+*.jpg
+v/
+.venv/
+__pycache__/
+.env
+.env.*
